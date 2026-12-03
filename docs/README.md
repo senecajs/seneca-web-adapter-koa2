@@ -86,12 +86,12 @@ patterns, exports, error codes or command line flags of its own.
 | Action errors handed to Koa | response behaviour | [Response](reference/response.md#errors), [Handle errors and status codes](how-to/handle-errors-and-status-codes.md) |
 | Body parser errors: status 400, 413, 415 | behaviour | [Parse request bodies](how-to/parse-request-bodies.md#1-handle-parser-errors), [Response](reference/response.md#errors) |
 | Request messages sent from the root instance, so action errors are not fatal | behaviour, since 2.0.0 | [Seneca 3 and Seneca 4](explanation/seneca-3-and-4.md#fatal-errors-and-the-root-instance), [Message](reference/message.md) |
-| Reply of `role:web,routes:*`: `{ routes }` | adapter reply | [Adapter](reference/adapter.md#reply) |
+| Reply of `role:web`: `{ routes }` | adapter reply | [Adapter](reference/adapter.md#reply) |
 | Error `no context provided` | error | [Adapter](reference/adapter.md#failure-modes) |
 | Unknown middleware name, missing `middleware` option, Koa application as `context` | errors | [Adapter](reference/adapter.md#failure-modes) |
 | Registration failure while the plugin initializes (fatal) | behaviour | [Adapter](reference/adapter.md#failure-modes) |
 | seneca-web module level state shared by all instances | limit | [Options](reference/options.md#seneca-web-messages-and-exports) |
-| `role:web,routes:*`, `role:web,set:server`, `init:web` | seneca-web action patterns (none are added by the adapter) | [Options](reference/options.md#seneca-web-messages-and-exports) |
+| `role:web`, `role:web,set:server`, `init:web` | seneca-web action patterns (none are added by the adapter) | [Options](reference/options.md#seneca-web-messages-and-exports) |
 | `web/context`, `web/mapRoutes`, `web/setServer` | seneca-web exports (none are added by the adapter) | [Options](reference/options.md#seneca-web-messages-and-exports) |
 
 ## Other documents

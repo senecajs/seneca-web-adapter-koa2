@@ -5,7 +5,7 @@ to register routes. You do not call it yourself; you pass it to
 `@seneca/web` as the `adapter` option, and the plugin calls it once per
 route mapping
 (at plugin initialization for the `routes` option, and for every
-`role:web,routes:*` message).
+`role:web` message that carries `routes`).
 
 ```js
 const Adapter = require('@seneca/web-adapter-koa2')

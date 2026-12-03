@@ -134,8 +134,8 @@ The adapter adds no action patterns and no exports. These belong to
 
 | Pattern | Message properties | Effect |
 | ------- | ------------------ | ------ |
-| `role:web,routes:*` | `routes` (required), and optionally `adapter`, `context`, `options`, `auth` for this mapping only | Maps the routes by calling the adapter. Replies with the adapter's result, `{ routes }`. |
-| `role:web,set:server` | `context`, `adapter`, `options`, `auth` | Replaces the defaults (each property that is given) used by later mappings, and replies `{ ok: true }`. A message that also carries `routes` (pattern `role:web,set:server,routes:*`) stores the new defaults and then maps the routes. In seneca-web 2.2.2 and earlier such a message was matched by `role:web,routes:*` instead, and the defaults were not replaced. |
+| `role:web` | `routes` (required), and optionally `adapter`, `context`, `options`, `auth` for this mapping only | Maps the routes by calling the adapter. Replies with the adapter's result, `{ routes }`. |
+| `role:web,set:server` | `context`, `adapter`, `options`, `auth` | Replaces the defaults (each property that is given) used by later mappings, and replies `{ ok: true }`. A message that also carries `routes` stores the new defaults and then maps the routes. In seneca-web 2.2.2 and earlier such a message was matched by `role:web,routes:*` instead, and the defaults were not replaced. |
 | `init:web` | | Plugin initialization: runs the `set:server` logic with the plugin options, which maps the `routes` option. |
 
 | Export | Value |

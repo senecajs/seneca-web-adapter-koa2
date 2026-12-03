@@ -501,7 +501,7 @@ describe('koa', () => {
         reply(null, { res: 'ping!' })
       })
 
-      si.add('role:web,routes:*', function (msg, cb) {
+      si.add('role:web', function (msg, cb) {
         msg.routes.middleware = [
           async function (ctx, next) {
             ctx.status = 200
