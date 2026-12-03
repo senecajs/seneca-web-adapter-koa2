@@ -20,7 +20,7 @@ Koa 2, connect).
 The contract is one function, `adapter(options, context, auth, routes,
 done)`, called with the Seneca instance as `this`. seneca-web calls it
 when the plugin initializes (for the `routes` option) and for every
-`role:web,routes:*` message. The adapter registers the routes on the
+`role:web` message that carries `routes`. The adapter registers the routes on the
 `context` and reports back with `done`. Everything else, including
 when the routes are mapped and which router is used, is decided by
 the application.
