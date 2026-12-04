@@ -20,13 +20,5 @@ module.exports = [
     rules: {
       'no-console': 'off'
     }
-  },
-  {
-    files: ['test/**/*.js'],
-    languageOptions: {
-      globals: {
-        ...globals.mocha
-      }
-    }
   }
 ]
