@@ -22,8 +22,8 @@
     "coverage": "nyc --reporter=html --report-dir=coverage npm test",
     "lint": "eslint .",
     "prettier": "prettier --write seneca-web-adapter-koa2.js test/*.js docs/examples/*.js",
-    "test": "mocha",
-    "test-debug": "mocha --inspect-brk"
+    "test": "node --test --test-timeout=11111 \"test/*.test.js\"",
+    "test-debug": "node --inspect-brk --test --test-isolation=none \"test/*.test.js\""
   },
   "files": [
     "LICENSE",
@@ -45,7 +45,6 @@
     "eslint": "^10.12.0",
     "globals": "^17.13.0",
     "koa": "^2.16.4",
-    "mocha": "^11.8.0",
     "nyc": "^17.1.0",
     "prettier": "^3.9.9",
     "seneca": "^4.0.0"
@@ -56,9 +55,6 @@
   },
   "dependencies": {
     "co-body": "^6.0.0"
-  },
-  "mocha": {
-    "bail": true
   },
   "prettier": {
     "semi": false,

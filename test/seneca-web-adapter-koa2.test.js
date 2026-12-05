@@ -1,6 +1,8 @@
 'use strict'
 
-const Assert = require('assert')
+const { describe, it, beforeEach, afterEach } = require('node:test')
+const Assert = require('node:assert/strict')
+
 const Seneca = require('seneca')
 const Web = require('@seneca/web')
 const Koa = require('koa')
@@ -42,7 +44,7 @@ describe('koa', () => {
     }
   }
 
-  beforeEach(done => {
+  beforeEach((t, done) => {
     app = new Koa()
     server = app.listen(0, '127.0.0.1', () => {
       base = 'http://127.0.0.1:' + server.address().port
@@ -52,7 +54,7 @@ describe('koa', () => {
     })
   })
 
-  afterEach(done => {
+  afterEach((t, done) => {
     server.close(() => si.close(err => done(err)))
   })
 

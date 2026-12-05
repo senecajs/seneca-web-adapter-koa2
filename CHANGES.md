@@ -23,7 +23,7 @@ prepared but never published; its changes are part of this release.
   longer added to request messages.
 - The Babel build is gone: `main` points at the source file and `lib/`
   is no longer published. The npm package now includes `docs/`.
-- Tests: mocha 11 without transpiling, `fetch` instead of `request`,
+- Tests: run without transpiling, `fetch` instead of `request`,
   servers on an ephemeral port, every Seneca instance closed; new tests
   for Koa state, `request$`/`response$`, error propagation and the
   fatal case. The tests read the action's error directly
@@ -41,6 +41,12 @@ prepared but never published; its changes are part of this release.
 - `package.json`: `repository.url` in the `git+https` form,
   `publishConfig.access` `public`; `package-lock.json` is no longer
   committed.
+- Tests run on the Node.js test runner (`node:test`) with
+  `node:assert/strict` instead of mocha 11 and the loose `assert`
+  module. The 15 tests are the same. mocha, its `bail` setting in
+  `package.json` and the mocha globals in `eslint.config.js` are
+  removed. `npm run coverage` still uses nyc. The repository has an
+  `.nvmrc` that selects Node.js 24.
 
 ## 1.2.0 2019-11-02
 
