@@ -40,7 +40,7 @@
     "koa": "^2.0.0",
     "seneca": "^4.0.0"
   },
-  "license": "ISC",
+  "license": "MIT",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@koa/router": "^15.7.0",
