@@ -23,6 +23,8 @@ prepared but never published; its changes are part of this release.
   longer added to request messages.
 - The Babel build is gone: `main` points at the source file and `lib/`
   is no longer published. The npm package now includes `docs/`.
+- The `license` field of `package.json` says `MIT`, as `LICENSE` does.
+  Earlier versions said `ISC` there.
 - Tests: run without transpiling, `fetch` instead of `request`,
   servers on an ephemeral port, every Seneca instance closed; new tests
   for Koa state, `request$`/`response$`, error propagation and the
